@@ -7,7 +7,7 @@ All other couplings need to be zero except these
       BLOCK NP # 
 
       1 5.000000e-01 # lam1norm         -- lambda1 and lambda 2 couplings -- 
-      2 1.000000e-01 # lam2norm
+      2 1.000000e-01 # lam2norm         -- these are the ones that needed to be changed ----
 
       6 1.000000e+00 # lam1r113
       9 1.000000e+00 # lam1r123
