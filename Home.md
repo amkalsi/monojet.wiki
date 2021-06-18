@@ -1,4 +1,4 @@
-Make sure b quark mass is zero
+Make sure b quark mass is zero in parameter card
 
 Modifications needed for parameter card
 
