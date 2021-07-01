@@ -89,18 +89,18 @@ How to run this to Qatar Cluster
 First of all, make sure that you load suitable gcc compiler and have appropriate ROOT env.
 For madgraph 2.6.7, Download and tar file and make sure to set up the env using following commands
 
-module load gcc/6.1.0
-source /lustre/sw/xc40/cle7/root/6.19.02/root_install/bin/thisroot.sh
+    module load gcc/6.1.0
+    source /lustre/sw/xc40/cle7/root/6.19.02/root_install/bin/thisroot.sh
 
 untar the MG file. For pythia, download the tar file of pythia: pythia8244.tgz
 
 Now, go inside Madgraph (MG5_aMC_v2_6_7) directory and execute the following command
 
-./bin/mg5_aMC
+    ./bin/mg5_aMC
 
 after this, use the following command
 
-install pythia8 --pythia8_tarball=/path/to/file/pythia8244.tgz
+    install pythia8 --pythia8_tarball=/path/to/file/pythia8244.tgz
 
 It will ask permissions to install the supporting libraries and MG_PYTHIA interface, please say yes for that
 
@@ -114,8 +114,9 @@ Now, for Delphes, Download the Delphes-3.4.2.tar.gz , untar it
 
 do,
 
-cd Delphes-3.4.2
-make
+     cd Delphes-3.4.2
+
+     make
 
 
 After compiling, you need to link it to Madgraph
@@ -124,7 +125,7 @@ For this, go inside MG5_aMC_v2_6_7 directory
 
 and set the Delphes path to [*] inside file input/mg5_configuration.txt
 
-delphes_path = /path/to/file/Delphes-3.4.2
+     delphes_path = /path/to/file/Delphes-3.4.2
 
 
 You are ready to go!!!
