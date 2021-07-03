@@ -89,7 +89,7 @@ How to run this to Qatar Cluster
 First of all, make sure that you load suitable gcc compiler and have appropriate ROOT env.
 For madgraph 2.6.7, Download and tar file and make sure to set up the env using following commands
 
-    module load gcc/6.1.0
+    module load gcc/8.3.0
     source /lustre/sw/xc40/cle7/root/6.19.02/root_install/bin/thisroot.sh
 
 untar the MG file. For pythia, download the tar file of pythia: pythia8244.tgz
