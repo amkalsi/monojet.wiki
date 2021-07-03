@@ -106,7 +106,8 @@ It will ask permissions to install the supporting libraries and MG_PYTHIA interf
 
 Confirm the pythia version from this file: MG5_aMC_v2_6_7/HEPTools/pythia8/share/Pythia8/xmldoc/Version.xml. It should say
 
-<parmfix name="Pythia:versionNumber" default="8.244"> 
+    
+    <parmfix name="Pythia:versionNumber" default="8.244"> 
 
 
 
