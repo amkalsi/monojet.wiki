@@ -84,7 +84,7 @@ Changes in pythia8 card
     JetMatching:qCut         = 60.0
 
 
-How to run this to Qatar Cluster
+###  How to run this to Qatar Cluster
 
 First of all, make sure that you load suitable gcc compiler and have appropriate ROOT env.
 For madgraph 2.6.7, Download and tar file and make sure to set up the env using following commands
